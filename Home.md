@@ -1,8 +1,4 @@
 <div align="center">
-  <a href="https://github.com/jane-212/javcap">
-    <img src="images/logo.png" alt="Logo" width="240" height="240">
-  </a>
-
   <h3 align="center">Javcap</h3>
 
   <p align="center">
